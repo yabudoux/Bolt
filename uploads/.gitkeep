@@ -1,0 +1,26 @@
+# Uploads Directory
+
+This directory is used to store uploaded product images.
+
+## Directory Structure:
+- uploads/
+  - products/ (product images)
+  - temp/ (temporary files)
+
+## File Permissions:
+- Directories: 755
+- Files: 644
+
+## Supported Image Formats:
+- JPEG (.jpg, .jpeg)
+- PNG (.png)
+- GIF (.gif)
+- WebP (.webp)
+
+## Maximum File Size:
+- 5MB per image
+
+## Security Notes:
+- Only image files are allowed
+- File names are sanitized and timestamped
+- Direct access to PHP files is blocked
